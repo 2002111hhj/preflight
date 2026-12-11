@@ -25,4 +25,4 @@ Preflight requests only the Jira read/write permissions and Forge app storage it
 
 ## Contact
 
-Questions about this policy: hanjunhe106@gmail.com
+Questions about this policy: reach out via X [@AZU_hanjun](https://x.com/AZU_hanjun).
